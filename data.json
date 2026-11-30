@@ -1,16 +1,16 @@
 {
-"meta_date": "2026-11-23T02:42:26+00:00",
+"meta_date": "2026-11-30T03:24:02+00:00",
 "title_date": "Nov 2026",
 "lang": [
-{"name":"Rust", "loc":6360653},
-{"name":"C", "loc":5648637},
-{"name":"C++", "loc":11625015},
-{"name":"JavaScript", "loc":16564614},
-{"name":"TypeScript", "loc":583459},
-{"name":"HTML", "loc":7104497},
-{"name":"Python", "loc":2290483},
-{"name":"Kotlin", "loc":1151396},
-{"name":"Java", "loc":151306},
-{"name":"Assembly", "loc":300614}
+{"name":"Rust", "loc":6358452},
+{"name":"C", "loc":5661154},
+{"name":"C++", "loc":11642903},
+{"name":"JavaScript", "loc":16625742},
+{"name":"TypeScript", "loc":584134},
+{"name":"HTML", "loc":7140265},
+{"name":"Python", "loc":2320656},
+{"name":"Kotlin", "loc":1170104},
+{"name":"Java", "loc":151413},
+{"name":"Assembly", "loc":300954}
 ]
 }
